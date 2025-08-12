@@ -1,0 +1,9 @@
+@model List<ShoppingApp.Models.Product>
+
+<h2>Your Cart</h2>
+<ul>
+@foreach (var item in Model) {
+    <li>@item.Name - $@item.Price</li>
+}
+</ul>
+<a href="/Cart/Checkout">Checkout</a>
